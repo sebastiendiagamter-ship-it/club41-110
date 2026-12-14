@@ -1,0 +1,18 @@
+{
+  "projet": {
+    "nom": "Club 41 Bordeaux 110 — page d'accueil",
+    "description": "Page d'accueil statique (HTML, manifest) qui mène à l'appli du Club 41 Bordeaux 110.",
+    "stack": [
+      "HTML/CSS statique",
+      "PWA (manifest, icônes)",
+      "GitHub Pages (dépôt public)"
+    ],
+    "contraintes": [
+      "Dépôt public : aucune donnée de membre",
+      "Rester simple et léger"
+    ],
+    "criticite": "faible",
+    "cheminsCritiques": [],
+    "motsClesCritiques": []
+  }
+}
